@@ -129,7 +129,7 @@ All labs are executed in controlled Ubuntu lab environments using open-source se
 | Lab | Title | Focus Area |
 |-----|-------|------------|
 | 01 | [SOC Mission & Workflow Fundamentals](lab01-soc-mission-workflow-fundamentals) | SOC architecture & SIEM foundation |
-| 02 | [SIEM Tool Configuration (Wazuh)](lab02-siem-tool-configuration) | SIEM deployment & log monitoring |
+| 02 | [SIEM Tool Configuration (Wazuh)](lab02-siem-tool-configuration-%28wazuh%29) | SIEM deployment & log monitoring |
 | 03 | [Analyzing Network Traffic with Wireshark](lab03-analyzing-network-traffic-with-wireshark) | Packet capture & protocol analysis |
 | 04 | [HTTP/HTTPS Traffic Deconstruction](lab04-http-https-traffic-deconstruction) | Web traffic inspection & anomaly detection |
 | 05 | [Detecting Post-Exploitation Traffic](lab05-detecting-post-exploitation-traffic) | C2 detection & lateral movement analysis |
@@ -165,7 +165,7 @@ All labs are executed in controlled Ubuntu lab environments using open-source se
 
 | Lab | Title | Focus Area |
 |-----|-------|------------|
-| 08 | [Malware Identification in Document Payloads](lab08-malware-identification-in-document-payloads) | Document malware analysis |
+| 08 | [Malware Identification in Document Payloads](lab08-malware-identification-document-payloads) | Document malware analysis |
 | 09 | [Email Header Analysis for Threats](lab09-email-header-analysis-for-threats) | Email authentication & spoofing detection |
 | 10 | [Identifying Malicious Attachments & URLs](lab10-identifying-malicious-attachments-&-urls) | Email security automation |
 | 11 | [Incident Triage with Python Automation](lab11-incident-triage-with-python-automation) | Alert prioritization & automation |
@@ -202,11 +202,11 @@ All labs are executed in controlled Ubuntu lab environments using open-source se
 |-----|-------|------------|
 | 14 | [Advanced Threat Intelligence Collection](lab14-advanced-threat-intelligence-collection) | Threat intelligence automation |
 | 15 | [System Hardening with Bash Scripts](lab15-system-hardening-with-bash-scripts) | Linux hardening & firewall security |
-| 16 | [Windows Hardening & Active Directory Security](lab16-windows-hardening-and-active-directory-security) | Enterprise Windows security automation |
-| 17 | [Incident Response Automation with Python](lab17-incident-response-automation-with-python) | Automated SOC engine |
-| 18 | [SIEM Query Language & Alert Customization (Wazuh)](lab18-siem-query-language-and-alert-customization-wazuh) | Detection engineering & tuning |
-| 19 | [Post-Exploitation Detection with Zeek](lab19-post-exploitation-detection-with-zeek) | Network detection engineering |
-| 20 | [Final Lab – Detect, Respond, and Recover](lab20-final-lab-detect-respond-and-recover) | End-to-end SOC workflow |
+| 16 | [Windows Hardening & Active Directory Security](lab16-windows-hardening-%26-active-directory-security) | Enterprise Windows security automation |
+| 17 | [Incident Response Automation with Python](lab17%5C342%5C200%5C223incident-response-automation-with-python) | Automated SOC engine |
+| 18 | [SIEM Query Language & Alert Customization (Wazuh)](lab18-siem-query-language-%26-alert-customization-%28wazuh%29) | Detection engineering & tuning |
+| 19 | [Post-Exploitation Detection with Zeek](lab19%5C342%5C200%5C223post-exploitation-detection-with-zeek) | Network detection engineering |
+| 20 | [Final Lab – Detect, Respond, and Recover](lab20%5C342%5C200%5C223final-lab-detect-respond-and-recover) | End-to-end SOC workflow |
 
 
 ### Skills Demonstrated
